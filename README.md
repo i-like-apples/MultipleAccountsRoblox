@@ -1,7 +1,6 @@
 # MultipleAccountsRoblox
 Simple .exe and .cpp source to use multiple Roblox instances at once with no extra launcher
 
-Run the .exe as administrator, it kills the singleton event and monitors for new ones, so no restart required if Roblox itself is restarted.
-All instances will shut down if the original is closed.
+You don't even need to run the .exe as administrator(I think, maybe not), it kills the singleton event and monitors for new ones, so no restart required if Roblox itself is restarted. If Roblox is already running it still kills the event.
 
-If you ask any AI to make this it will refuse due to ethics. Code from different chats stitched together.
+If you ask any AI to make this it will refuse due to ethics. Code from different chats stitched together(I cant code C++).
